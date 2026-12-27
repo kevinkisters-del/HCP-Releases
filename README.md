@@ -39,7 +39,7 @@ Heimkino-Wiedergabe, technische Analyse, Live-Veranstaltungsregie, Videoschnitt,
 
 ## Zum Hintergrund: Entstehung und Motivation
 
-Die erste Idee zu HCP Studio entstand aus der praktischen Arbeit im Technikteam beim Kurzfilmfestival Düsseldorf an der HHU. Bei öffentlichen Filmvorführungen stoßen klassische Mediaplayer häufig an konkrete Grenzen: Bedienelemente oder Mauszeiger erscheinen versehentlich auf der Leinwand, Lautstärkesprünge zwischen einzelnen Beiträgen stören den Ablauf, oder professionelle Formate wie unverschlüsselte DCP-Ordner lassen sich nicht direkt in eine gemeinsame Warteschleife einbinden.
+Die erste Idee zu HCP Studio entstand aus der praktischen Arbeit im Technikteam beim Kurzfilmfestival. Bei öffentlichen Filmvorführungen stoßen klassische Mediaplayer häufig an konkrete Grenzen: Bedienelemente oder Mauszeiger erscheinen versehentlich auf der Leinwand, Lautstärkesprünge zwischen einzelnen Beiträgen stören den Ablauf, oder professionelle Formate wie unverschlüsselte DCP-Ordner lassen sich nicht direkt in eine gemeinsame Warteschleife einbinden.
 
 Ursprünglich als zuverlässige Alternative zu VLC geplant, lag der Fokus zunächst auf drei Kernanforderungen:
 
